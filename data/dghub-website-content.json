@@ -1,0 +1,245 @@
+{
+  "site": {
+    "name": "dgHub",
+    "programName": "dgHub",
+    "language": "en"
+  },
+  "navigation": [
+    {
+      "label": "Home",
+      "page": "home",
+      "icon": "house"
+    },
+    {
+      "label": "About",
+      "page": "about",
+      "icon": "info"
+    },
+    {
+      "label": "Future & legacy",
+      "page": "future",
+      "icon": "forward"
+    },
+    {
+      "label": "Activities",
+      "page": "activities",
+      "icon": "calendar-days"
+    },
+    {
+      "label": "Team",
+      "page": "team",
+      "icon": "users"
+    }
+  ],
+  "pages": {
+    "home": {
+      "hero": {
+        "label": "Koshi Province Telemedicine",
+        "title": "A digital health network built to last",
+        "description": "The Koshi Telemedicine program connected health workers at local facilities with doctors and specialists at B.P. Koirala Institute of Health Sciences (BPKIHS). As implementation comes to a close, this site preserves what was built and supports the next phase of local ownership."
+      },
+      "reach": [
+        {
+          "value": 106,
+          "label": "Sites Deployed",
+          "description": "Operational telemedicine centers supporting remote consultations.",
+          "icon": "hospital"
+        },
+        {
+          "value": 56,
+          "label": "Municipalities Covered",
+          "description": "Local governments connected to improve healthcare access.",
+          "icon": "landmark"
+        },
+        {
+          "value": 13,
+          "label": "Districts Reached",
+          "description": "Coverage across Terai, Hill, and Mountain communities.",
+          "icon": "map-pin"
+        },
+        {
+          "value": "Koshi",
+          "label": "Province-Wide Impact",
+          "description": "Bridging distance with coordinated specialist support.",
+          "icon": "globe"
+        }
+      ],
+      "challenges": {
+        "title": "From implementation to the next chapter",
+        "intro": "We have moved beyond discussing what telemedicine is and how it works to exploring its challenges, opportunities, and future potential, building on the success stories we already have.",
+        "items": [
+          {"title": "What still gets in the way", "description": "Unreliable connectivity and power, limited equipment, staff time, privacy concerns, and gaps in follow-up can make digital care difficult to deliver consistently.", "icon": "challenges"},
+          {"title": "Where the opportunity lies", "description": "Telemedicine can help local teams access specialist advice, reduce avoidable travel, strengthen referrals, and support ongoing learning when it is integrated into routine care.", "icon": "opportunities"},
+          {"title": "What the future requires", "description": "Sustained progress will depend on local ownership, practical financing, interoperable records, workforce support, evidence, and equitable access for patients.", "icon": "future"}
+        ]
+      }
+    },
+    "about": {
+      "title": "About dgHub",
+      "intro": "BPKIHS leads the Koshi telemedicine program in collaboration with dgHub and the University of Geneva. The program works to improve access to primary care in rural Koshi Province, with particular attention to women, older people, and underserved communities.",
+      "howItWorks": [
+        "A local health worker assesses the patient and uses a tablet and available internet to consult the BPKIHS team on a scheduled day.",
+        "BPKIHS doctors and specialists advise on diagnosis and management or provide a second opinion.",
+        "Female Community Health Volunteers explain the service to communities. A hotline helps health workers with technical and medical queries."
+      ],
+      "sustainability": "With implementation nearing completion, the focus shifts from project delivery to sustaining the knowledge, relationships, and operating practices developed through the program. This website will remain a public record and a practical starting point for future digital health collaboration.",
+      "partners": {
+        "title": "Program partners",
+        "items": [
+          {
+            "name": "B.P. Koirala Institute of Health Sciences",
+            "image": {
+              "src": "https://files.dghub.org/koshi/bpkihs.png",
+              "alt": "B.P. Koirala Institute of Health Sciences"
+            }
+          },
+          {
+            "name": "Government of Nepal",
+            "image": {
+              "src": "https://files.dghub.org/koshi/nepal-goverment.png",
+              "alt": "Government of Nepal"
+            }
+          },
+          {
+            "name": "Geneva Digital Health Hub",
+            "image": {
+              "src": "https://files.dghub.org/koshi/gdhub_logo.png",
+              "alt": "Geneva Digital Health Hub"
+            }
+          },
+          {
+            "name": "University of Geneva",
+            "image": {
+              "src": "https://files.dghub.org/koshi/unige.png",
+              "alt": "University of Geneva"
+            }
+          }
+        ]
+      }
+    },
+    "services": {
+      "title": "Telemedicine services",
+      "intro": "The implementation phase is nearing completion. This page records the telemedicine model, services, and operating experience that can inform future programs and local continuation.",
+      "items": [
+        {
+          "title": "Telemedicine 2.0",
+          "description": "BPKIHS and the Geneva Digital Health Hub resumed telemedicine at four facilities in Dhankuta, Bhojpur, Udayapur, and Ilam. Local teams use the program’s online system to register and record consultations. Weekly sessions connect them with BPKIHS clinicians.",
+          "icon": "video"
+        }
+      ]
+    },
+    "activities": {
+      "title": "Activities",
+      "items": [
+        {
+          "type": "Webinar",
+          "title": "Strengthening Telemedicine Together",
+          "date": "2026-11-19",
+          "description": "A collaborative webinar organized by the eHealth & Telemedicine Program at BPKIHS where health workers across Koshi Province shared practical telemedicine experiences, discussed current challenges, built skills, and explored opportunities to expand effective services.",
+          "link": {
+            "label": "View webinar details",
+            "url": "https://dghub.org",
+            "icon": "external-link"
+          },
+          "icon": "presentation"
+        },
+        {
+          "type": "Workshop",
+          "title": "Digital Health & Electronic Medical Records Training",
+          "date": "2026-12-15",
+          "description": "An interactive session for district hospital clinicians and IT staff on implementing interoperable patient records, data privacy protocols, and tele-consultation workflows across rural health posts.",
+          "link": {
+            "label": "View workshop details",
+            "url": "https://dghub.org",
+            "icon": "external-link"
+          },
+          "icon": "presentation"
+        }
+      ],
+      "intro": "Explore events and shared learning from health workers who delivered telemedicine in Koshi Province. These activities form part of the program record and can guide future implementation."
+    },
+    "team": {
+      "title": "Meet the team",
+      "intro": "The eHealth & Telemedicine Program at BPKIHS leads clinical coordination, technical support, and implementation.",
+      "members": [
+        {
+          "name": "Prof. (Dr.) Narendra Bhatta",
+          "role": "Focal Person, eHealth & Telemedicine Program",
+          "bio": "B.P. Koirala Institute of Health Sciences, Dharan, Nepal",
+          "imageUrl": "https://dghealthcon.net/images/prof-narendra-bhatta.jpg",
+          "imageAlt": "Prof. Dr. Narendra Bhatta"
+        },
+        {
+          "name": "Dr. Pramendra Prasad Gupta",
+          "role": "Medical Coordinator, eHealth & Telemedicine Program",
+          "bio": "B.P. Koirala Institute of Health Sciences, Dharan, Nepal",
+          "imageUrl": "https://webinar.dghub.org/assets/images/dr-pramendra-gupta.jpg",
+          "imageAlt": "Dr. Pramendra Prasad Gupta"
+        },
+        {
+          "name": "Rakesh Kumar Das",
+          "role": "IT Head",
+          "bio": "B.P. Koirala Institute of Health Sciences",
+          "imageUrl": "https://dghealthcon.net/images/rakesh-kumar-das-removebg-preview.png",
+          "imageAlt": "Rakesh Kumar Das"
+        },
+        {
+          "name": "Anish Bhattarai",
+          "role": "Technical Coordinator",
+          "bio": "eHealth and Telemedicine Program (BPKIHS)",
+          "imageUrl": "https://webinar.dghub.org/assets/images/Anish-Bhattarai.jpg",
+          "imageAlt": "Anish Bhattarai"
+        },
+        {
+          "name": "Santoshi Limbu",
+          "role": "Research Assistant",
+          "bio": "Scaleup Program (BPKIHS)",
+          "imageUrl": "https://webinar.dghub.org/assets/images/Santoshi-Limbu.jpg",
+          "imageAlt": "Santoshi Limbu"
+        }
+      ]
+    },
+    "future": {
+      "title": "The next chapter of Koshi Telemedicine",
+      "intro": "The program is approaching completion. Its future value is not only in the consultations delivered, but also in the local capacity, partnerships, and practical lessons created across Koshi Province.",
+      "purpose": "This website will continue as a public program archive and a point of connection for health workers, municipalities, government partners, researchers, and future implementers.",
+      "priorities": [
+        "Document the model, results, and lessons learned from implementation.",
+        "Support local teams and partners who want to sustain or adapt telemedicine services.",
+        "Share evidence and practical resources for future digital health initiatives.",
+        "Keep a clear contact route open for collaboration and technical questions."
+      ],
+      "uses": [
+        {"title": "A public record", "description": "Preserve the story of the network, its partners, activities, and reach across Koshi Province.", "icon": "presentation"},
+        {"title": "A learning resource", "description": "Help future programs learn from the operational experience of local health workers and BPKIHS specialists.", "icon": "help"},
+        {"title": "A collaboration point", "description": "Connect municipalities, health institutions, and digital health partners around future opportunities.", "icon": "network"}
+      ]
+    },
+    "contact": {
+      "title": "Contact the Koshi telemedicine program",
+      "intro": "Get help with municipality coordination, telemedicine operations, and technical support.",
+      "organization": "eHealth & Telemedicine Program, B.P. Koirala Institute of Health Sciences",
+      "address": "Ghopa, Dharan, Nepal",
+      "email": "ehealth@bpkihs.edu",
+      "contacts": [
+        {
+          "role": "Clinical coordination",
+          "name": "Dr. Pramendra Prasad Gupta",
+          "phone": "+977 98520 56289",
+          "tel": "tel:+9779852056289",
+          "icon": "stethoscope"
+        },
+        {
+          "role": "Technical coordination",
+          "name": "Anish Bhattarai",
+          "phone": "+977 98425 25125",
+          "tel": "tel:+9779842525125",
+          "icon": "headset"
+        }
+      ],
+      "addressIcon": "map-pin",
+      "emailIcon": "mail"
+    }
+  },
+  "iconLibrary": "Lucide"
+}

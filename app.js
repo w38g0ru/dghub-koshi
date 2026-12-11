@@ -1,0 +1,141 @@
+let data;
+fetch("data/dghub-website-content.json?v=3")
+  .then((r) => r.json())
+  .then((json) => {
+    data = json;
+    render();
+  });
+const nav = document.querySelector("#main-nav"),
+  footerLinks = document.querySelector("#footer-links");
+
+function icon(name) {
+  return ({
+    mail: "✉",
+    images: "▧",
+    stethoscope: "✚",
+    heart: "♡",
+    network: "⌘",
+    video: "◉",
+    presentation: "▤",
+    map: "⌖",
+    hospital: "▥",
+    users: "♧",
+    help: "?",
+    external: "↗",
+    challenges: "⚠",
+    opportunities: "＋",
+    future: "◎",
+  } [name] || "•");
+}
+
+function link(page, label, cls = "") {
+  return `<a class="${cls}" href="#${page}">${label}</a>`;
+}
+
+function render() {
+  const pages = data.pages;
+  nav.innerHTML = data.navigation.map((n) => link(n.page, n.label)).join("");
+  footerLinks.innerHTML = data.navigation
+    .slice(1, 6)
+    .map((n) => link(n.page, n.label))
+    .join("");
+  const page = location.hash.slice(1) || "home";
+  document.title = `${data.site.programName} · ${pages[page]?.title || "Telemedicine for Koshi Province"}`;
+  nav
+    .querySelectorAll("a")
+    .forEach((a) =>
+      a.classList.toggle("active", a.getAttribute("href") === `#${page}`),
+    );
+  document.querySelector("#app").innerHTML = pageHTML(
+    page,
+    pages[page] || pages.home,
+  );
+  if (page === "home") {
+    document.querySelectorAll(".reach-card").forEach((card, index) => {
+      const item = pages.home.reach[index];
+      if (!item) return;
+      card.querySelector(".value").textContent = item.value;
+      card.querySelector("p").textContent = item.label;
+      let description = card.querySelector(".reach-description");
+      if (!description) {
+        description = document.createElement("p");
+        description.className = "reach-description";
+        card.appendChild(description);
+      }
+      description.textContent = item.description || "";
+    });
+  }
+  window.scrollTo(0, 0);
+  document
+    .querySelectorAll(".faq-q")
+    .forEach(
+      (q) => (q.onclick = () => q.parentElement.classList.toggle("open")),
+    );
+  nav.classList.remove("open");
+}
+
+function pageHTML(page, p) {
+  if (page === "home") return home(p);
+  if (page === "about") return about(p);
+  if (page === "services") return generic(p, "services");
+  if (page === "activities") return activities(p);
+  if (page === "team") return team(p);
+  if (page === "faq") return faq(p);
+  if (page === "future") return future(p);
+  return contact(p);
+}
+
+function future(p) {
+  return `${pageTop(p)}<section class="section"><div class="container split"><div class="prose"><p>${p.intro}</p><p>${p.purpose}</p></div><div><p class="eyebrow">What happens next</p><ol class="checklist">${p.priorities.map((x) => `<li>${x}</li>`).join("")}</ol></div></div></section><section class="section" style="background:var(--sky)"><div class="container"><p class="eyebrow">A resource for the future</p><div class="cards">${p.uses.map((x) => `<article class="card"><div class="card-icon">${icon(x.icon)}</div><h3>${x.title}</h3><p>${x.description}</p></article>`).join("")}</div></div></section>`;
+}
+
+function pageTop(p) {
+  return `<section class="page-hero"><div class="container"><p class="eyebrow">dgHub programme</p><h1>${p.title}</h1>${p.intro ? `<p>${p.intro}</p>` : ""}</div></section>`;
+}
+
+function home(p) {
+  return `<section class="hero"><div class="container hero-inner"><div><p class="eyebrow">${p.hero.label}</p><h1>${p.hero.title}</h1><p>${p.hero.description}</p></div><div class="hero-art" style="background-image:url('https://webinar.dghub.org/assets/images/bpkihs-spoke-telemedicine.webp');background-position:center 28%" aria-label="Spoke telemedicine consultation"><span style="position:absolute;left:13%;bottom:24%;width:54%;border-top:3px dotted var(--orange);transform:rotate(-14deg);transform-origin:left center"></span><span style="position:absolute;right:11%;top:18%;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--orange);color:#fff;font-size:25px;box-shadow:0 8px 20px rgba(0,0,0,.18)" aria-hidden="true">▣</span></div></div></section><section class="reach section"><div class="container"><div class="reach-grid">${p.reach.map((x) => `<div class="reach-card"><div class="value">${x.value}</div><p>${x.label}</p></div>`).join("")}</div></div></section><section class="section" style="background:var(--sky)"><div class="container"><p class="eyebrow">The next conversation</p><h2>${p.challenges.title}</h2><blockquote style="width:100%;margin:44px 0 56px;padding:34px 8%;border-top:1px solid var(--teal);border-bottom:1px solid var(--teal);color:var(--ink);text-align:center;font:600 clamp(22px,3vw,36px)/1.25 Manrope;letter-spacing:-.04em"><span style="display:block;color:var(--orange);font:800 64px/.6 Georgia;margin-bottom:20px">“</span><span style="display:block;color:var(--teal);font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:16px">A changing conversation</span>${p.challenges.intro}</blockquote><div class="cards">${p.challenges.items.map((x) => `<article class="card" style="height:100%"><div class="card-icon" style="font-size:30px;background:var(--mint);width:54px;height:54px;border-radius:50%;display:grid;place-items:center">${icon(x.icon)}</div><h3>${x.title}</h3><p>${x.description}</p></article>`).join("")}</div></div></section>`;
+}
+
+function about(p) {
+  return `${pageTop(p)}<section class="section"><div class="container split"><div class="prose"><p>${p.intro}</p><p>${p.sustainability}</p></div><div><p class="eyebrow">How it works</p><ol class="checklist">${p.howItWorks.map((x) => `<li>${x}</li>`).join("")}</ol></div></div></section><section class="section" style="background:var(--sky)"><div class="container"><h2 style="margin:0 0 30px">${p.partners.title}</h2><div class="partners">${p.partners.items.map((x) => `<div class="partner">${x.image ? `<img src="${x.image.src}" alt="${x.image.alt}">` : x.name}</div>`).join("")}</div></div></section>`;
+}
+
+function generic(p) {
+  return `${pageTop(p)}<section class="section"><div class="container"><div class="cards">${p.items.map((x) => `<article class="card"><div class="card-icon">${icon(x.icon)}</div><h3>${x.title}</h3><p>${x.description}</p></article>`).join("")}</div></div></section>`;
+}
+
+function activities(p) {
+  return `${pageTop(p)}<section class="section"><div class="container activity-list">${p.items.map((x) => `<div class="activity"><div class="date"><b>${new Date(x.date).getDate()}</b>${new Date(x.date).toLocaleString("en", { month: "short" })}<br>${new Date(x.date).getFullYear()}</div><div><p class="eyebrow">${x.type}</p><h3>${x.title}</h3><p>${x.description}</p></div>${x.link ? `<a class="button" href="${x.link.url}" target="_blank">${x.link.label || "View activity"} ↗</a>` : ""}</div>`).join("")}</div></section>`;
+}
+
+function team(p) {
+  return `${pageTop(p)}<section class="section"><div class="container"><div class="team-grid">${p.members.map((x) => `<article class="person"><img src="${x.imageUrl}" alt="${x.imageAlt}"><div class="person-info"><h3>${x.name}</h3><div class="role">${x.role}</div><p>${x.bio}</p></div></article>`).join("")}</div></div></section>`;
+}
+
+function faq(p) {
+  return `${pageTop(p)}<section class="section"><div class="container faq-list">${p.items.map((x) => `<div class="faq-item"><button class="faq-q">${x.question}<span>+</span></button><div class="faq-a">${x.answer}</div></div>`).join("")}<a class="button" href="#contact" style="margin-top:34px">Contact the program team ↗</a></div></section>`;
+}
+
+function contact(p) {
+  return `${pageTop(p)}<section class="section"><div class="container contact-grid"><div class="contact-card"><div class="contact-icon">⌖</div><h3>Visit the program</h3><p>${p.organization}</p><p>${p.address}</p><a href="mailto:${p.email}">${p.email}</a></div>${p.contacts.map((x) => `<div class="contact-card"><div class="contact-icon">${icon(x.icon)}</div><h3>${x.role}</h3><p>${x.name}</p><a href="${x.tel}">${x.phone}</a></div>`).join("")}</div></section>`;
+}
+const originalHome = home;
+home = function(p) {
+  const html = originalHome(p),
+    start = html.indexOf('<section class="reach section">'),
+    end = html.indexOf("</section>", start) + 10,
+    reach = `<section class="reach section"><div class="container"><div class="reach-grid">${p.reach.map((x) => `<div class="reach-card"><div class="value">${x.value}</div><p>${x.label}</p><p class="reach-description">${x.description || ""}</p></div>`).join("")}</div></div></section>`;
+  return html.slice(0, start) + reach + html.slice(end);
+};
+const originalAbout = about;
+about = function (p) {
+  const html = originalAbout(p);
+  const start = html.indexOf('<section class="section">');
+  const end = html.indexOf('</section>', start) + 10;
+  const section = `<section class="section"><div class="container split"><div class="prose"><p>${p.intro}</p><p>${p.sustainability}</p></div><img class="about-logo" src="assets/images/dghub-facebook-profile.png" alt="dgHub logo"></div></section>`;
+  return html.slice(0, start) + section + html.slice(end);
+};
+window.addEventListener("hashchange", () => data && render());
+document.querySelector(".menu-toggle").onclick = () =>
+  nav.classList.toggle("open");
