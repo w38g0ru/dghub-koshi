@@ -1,5 +1,5 @@
 let data;
-fetch("data/dghub-website-content.json?v=3")
+fetch("data/dghub-website-content.json?v=4")
   .then((r) => r.json())
   .then((json) => {
     data = json;
@@ -108,13 +108,14 @@ function updateSEO(page, p) {
 
 function pageHTML(page, p) {
   if (page === "home") return home(p);
-  if (page === "about") return about(p);
+  if (page === "introduction") return about(p);
+  if (page === "aboutUs") return aboutUs(p);
   if (page === "services") return generic(p, "services");
   if (page === "activities") return activities(p);
   if (page === "team") return team(p);
   if (page === "faq") return faq(p);
-  if (page === "future") return future(p);
-  return contact(p);
+  if (page === "contact") return contact(p);
+  return home(data.pages.home);
 }
 
 function future(p) {
@@ -130,7 +131,11 @@ function home(p) {
 }
 
 function about(p) {
-  return `<section class="page-hero"><div class="container"><p class="eyebrow">${p.label || "About the program"}</p><h1>${p.title}</h1><p>${p.description}</p></div></section><section class="section"><div class="container"><div class="about-intro"><p class="eyebrow">The program at a glance</p><p class="about-lead">${p.description}</p></div><div class="about-highlights">${p.highlights.map((x, index) => `<article class="about-highlight"><div class="about-highlight-number">0${index + 1}</div><div><h2>${x.title}</h2><p>${x.description}</p></div></article>`).join("")}</div></div></section><section class="section about-partners" style="background:var(--sky)"><div class="container"><p class="eyebrow">Working together</p><h2>Program partners</h2><div class="partner-list">${p.partners.map((x) => `<div class="partner-list-item"><span aria-hidden="true">＋</span><span>${x}</span></div>`).join("")}</div></div></section>`;
+  return `<section class="page-hero"><div class="container"><p class="eyebrow">${p.label || "About the program"}</p><h1>${p.title}</h1><p>${p.shortDescription || p.description}</p></div></section><section class="section about-overview"><div class="container"><div class="about-intro"><p class="eyebrow">The program at a glance</p><p class="about-lead">${p.description}</p></div><div class="about-highlights">${p.highlights.map((x, index) => `<article class="about-highlight"><div class="about-highlight-number">0${index + 1}</div><div><h2>${x.title}</h2><p>${x.description}</p></div></article>`).join("")}</div></div></section><section class="section about-partners" style="background:var(--sky)"><div class="container"><p class="eyebrow">Working together</p><h2>Program partners</h2><div class="partner-list">${p.partners.map((x) => `<div class="partner-list-item"><span aria-hidden="true">＋</span><span>${x}</span></div>`).join("")}</div></div></section>`;
+}
+
+function aboutUs(p) {
+  return `<section class="page-hero"><div class="container"><p class="eyebrow">${p.label}</p><h1>${p.title}</h1><p>${p.programIntro}</p></div></section><section class="section about-us-intro"><div class="container"><div class="about-us-copy"><p class="eyebrow">Our purpose</p><p>${p.programIntro}</p></div></div></section><section class="section about-us-partners" style="background:var(--sky)"><div class="container"><p class="eyebrow">${p.partnersSection.title}</p><h2>${p.partnersSection.title}</h2><p class="section-intro">${p.partnersSection.intro}</p><div class="about-us-partner-grid">${p.partnersSection.list.map((partner) => `<article class="about-us-partner">${partner.logo ? `<img src="${partner.logo}" alt="${partner.name} logo">` : `<div class="partner-mark" aria-hidden="true">＋</div>`}<div><h3>${partner.name}</h3><p>${partner.location}</p><strong>${partner.role}</strong></div></article>`).join("")}</div></div></section>`;
 }
 
 function generic(p) {

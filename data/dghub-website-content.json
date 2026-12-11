@@ -11,14 +11,14 @@
       "icon": "house"
     },
     {
-      "label": "About",
-      "page": "about",
+      "label": "Introduction",
+      "page": "introduction",
       "icon": "info"
     },
     {
-      "label": "Future & legacy",
-      "page": "future",
-      "icon": "forward"
+      "label": "About",
+      "page": "aboutUs",
+      "icon": "info"
     },
     {
       "label": "Activities",
@@ -39,13 +39,13 @@
       },
       "hero": {
         "label": "Koshi Province Telemedicine",
-        "title": "Equitable primary care, built for local ownership",
+        "title": "Bridging Rural Health Gaps Across Koshi Province",
         "description": "Connecting 100 rural health posts across Koshi Province with doctors and specialists at B.P. Koirala Institute of Health Sciences (BPKIHS) to overcome geographical and gender barriers. This platform preserves our tele-expertise network, training resources, and impact data to support long-term local leadership."
       },
       "reach": [
         {
           "value": 106,
-          "label": "Sites Deployed",
+          "label": "Rural Health Centers Connected",
           "description": "Operational telemedicine centers supporting remote consultations.",
           "icon": "hospital"
         },
@@ -63,7 +63,7 @@
         },
         {
           "value": "Koshi",
-          "label": "Province-Wide Impact",
+          "label": "Province-Wide Network",
           "description": "Bridging distance with coordinated specialist support.",
           "icon": "globe"
         }
@@ -78,13 +78,26 @@
         ]
       }
     },
-    "about": {
+    "aboutUs": {
+      "seo": {"title": "About Us | Advancing Equitable Digital Health | dgHub", "description": "Learn how the Koshi Telemedicine program advances equitable digital health across Eastern Nepal through local clinical leadership and trusted partnerships."},
+      "label": "About Us",
+      "title": "Advancing Equitable Digital Health in Eastern Nepal",
+      "programIntro": "The Koshi Telemedicine program connects 100 rural health posts across all 14 districts of Koshi Province with specialists at B.P. Koirala Institute of Health Sciences (BPKIHS) in Dharan, expanding equitable primary care to over 627,000 people. Proven to significantly reduce unnecessary hospital referrals and patient travel expenses, the initiative pairs resilient tablet infrastructure with 400 trained local health workers and Female Community Health Volunteers (FCHVs)—building a self-sustaining network designed for long-term local ownership within Nepal's national health system.",
+      "partnersSection": {"title": "Our Partners", "intro": "Led by B.P. Koirala Institute of Health Sciences (BPKIHS) in Dharan, the initiative is co-developed with the Geneva Digital Health Hub (gdhub / HI5Lab, University of Geneva), the Swiss Agency for Development and Cooperation (SDC), and the RAFT Telemedicine Network. Local implementation and long-term sustainability are anchored through Koshi Province health authorities, local municipalities, and Hospital Development Committees.", "list": [
+        {"name": "B.P. Koirala Institute of Health Sciences (BPKIHS)", "location": "Dharan, Nepal", "role": "Local Clinical Hub & Implementation Lead", "logo": "assets/images/bpkihs.png"},
+        {"name": "Geneva Digital Health Hub (gdhub) — HI5Lab", "location": "University of Geneva, Switzerland", "role": "Digital Health Research & Evaluation Partner", "logo": "assets/images/dghub-logo.png"},
+        {"name": "Swiss Agency for Development and Cooperation (SDC)", "location": "Switzerland / Nepal", "role": "Strategic & Development Support Partner"},
+        {"name": "RAFT Telemedicine Network & Local Municipalities", "location": "Koshi Province, Nepal", "role": "Telemedicine Expertise & Local Governance"}
+      ]}
+    },
+    "introduction": {
       "seo": {
-        "title": "About Koshi Telemedicine | dgHub",
-        "description": "Learn how the Koshi Telemedicine program connects rural health posts with BPKIHS specialists and expands equitable primary care across Nepal's Koshi Province."
+        "title": "Introduction to Koshi Telemedicine | dgHub",
+        "description": "Discover the Koshi Telemedicine program's origins, reach, community impact, and model for expanding equitable primary care across Nepal's Koshi Province."
       },
-      "label": "About the Program",
+      "label": "Introduction",
       "title": "Bridging Rural Health Gaps Through Tele-Expertise",
+      "shortDescription": "The Koshi Telemedicine program connects 100 rural health posts across all 14 districts of Koshi Province with specialists at B.P. Koirala Institute of Health Sciences (BPKIHS) in Dharan, expanding equitable primary care to over 627,000 people. Proven to significantly reduce unnecessary hospital referrals and patient travel expenses, the initiative pairs resilient tablet infrastructure with 100+ trained local health workers and Female Community Health Volunteers (FCHVs)—building a self-sustaining network designed for long-term local ownership within Nepal’s national health system.",
       "description": "Initiated in 2013 and expanding into active telemedicine pilots in 2015 across Bhojpur, Dhankuta, Ilam, and Udayapur, the Koshi Telemedicine program connects peripheral health posts with specialists at B.P. Koirala Institute of Health Sciences (BPKIHS) in Dharan. Developed in collaboration with the Geneva Digital Health Hub (gdhub / HI5Lab, University of Geneva), the Swiss Agency for Development and Cooperation (SDC), and the RAFT network, the initiative scales tablet-based teleconsultations to 100 rural health posts across all 14 districts of Koshi Province—serving a catchment population of over 627,000 people.",
       "highlights": [
         {
@@ -92,67 +105,33 @@
           "description": "In rural Koshi Province, rough terrain and limited doctor availability leave many communities days away from hospital care. By equipping local health posts for weekly teleconsultations and training Female Community Health Volunteers (FCHVs), the program expands equitable access to primary, maternal, child, and chronic care—especially for women facing mobility and household constraints."
         },
         {
-          "title": "Proven Clinical & Economic Impact",
-          "description": "Pilot deployments across eastern Nepal reduced patient referral rates from 72% to 31% and cut care-related costs from 29% to 13%, saving families long travel times and out-of-pocket expenses while managing over 60% of cases locally."
-        },
-        {
           "title": "Built for Local Ownership & Sustainability",
           "description": "With 200 peripheral health workers and 200 FCHVs trained, low-cost tablet infrastructure, and Memoranda of Understanding (MoUs) with local municipalities and Hospital Development Committees, the network is designed to transition seamlessly into Nepal's national digital health strategy."
+        },
+        {
+          "title": "Province-Wide Scale Across 100 Rural Health Posts",
+          "description": "Expanding across all 14 districts of Koshi Province, the network equips 100 internet-connected rural health posts with dedicated weekly teleconsultation schedules—extending specialist support from BPKIHS in Dharan to a catchment population of over 627,000 people, including more than 321,000 women and 47,000 elderly residents."
+        },
+        {
+          "title": "Grassroots Community Mobilization & Health Education",
+          "description": "Trained Female Community Health Volunteers (FCHVs) lead local awareness sessions and demonstrations in native languages, reaching approximately 113,000 community members to build trust in digital healthcare, improve early care-seeking behavior, and curb inappropriate antibiotic use."
+        },
+        {
+          "title": "Resilient Infrastructure & Technical Support",
+          "description": "Designed for rural realities, each site pairs accessible tablet devices, microphones, and speakers with low-bandwidth and offline deferred-consultation workflows, backup power solutions, a dedicated BPKIHS helpdesk, and nearby technical teams to minimize interruptions."
+        },
+        {
+          "title": "Data-Driven Evaluation & Global Knowledge Sharing",
+          "description": "Through structured pre- and post-deployment tracking, gender-disaggregated consultation metrics, and formative supervision workshops, the program generates actionable evidence aligned with UN Sustainable Development Goals (SDGs 3, 9, and 10) to guide national and international digital health policy."
         }
       ],
+
       "partners": [
         "B.P. Koirala Institute of Health Sciences (BPKIHS), Dharan",
         "Geneva Digital Health Hub (gdhub) — HI5Lab, University of Geneva",
         "Swiss Agency for Development and Cooperation (SDC)",
         "RAFT Telemedicine Network & Local Municipalities of Koshi Province"
       ]
-    },
-    "about_": {
-      "seo": {
-        "title": "About the Koshi Telemedicine Program | dgHub",
-        "description": "Learn about dgHub's Koshi Telemedicine program, its BPKIHS and University of Geneva partners, and how it supports rural healthcare in Nepal."
-      },
-      "title": "About dgHub",
-      "intro": "BPKIHS leads the Koshi telemedicine program in collaboration with dgHub and the University of Geneva. The program works to improve access to primary care in rural Koshi Province, with particular attention to women, older people, and underserved communities.",
-      "howItWorks": [
-        "A local health worker assesses the patient and uses a tablet and available internet to consult the BPKIHS team on a scheduled day.",
-        "BPKIHS doctors and specialists advise on diagnosis and management or provide a second opinion.",
-        "Female Community Health Volunteers explain the service to communities. A hotline helps health workers with technical and medical queries."
-      ],
-      "sustainability": "With implementation nearing completion, the focus shifts from project delivery to sustaining the knowledge, relationships, and operating practices developed through the program. This website will remain a public record and a practical starting point for future digital health collaboration.",
-      "partners": {
-        "title": "Program partners",
-        "items": [
-          {
-            "name": "B.P. Koirala Institute of Health Sciences",
-            "image": {
-              "src": "https://files.dghub.org/koshi/bpkihs.png",
-              "alt": "B.P. Koirala Institute of Health Sciences"
-            }
-          },
-          {
-            "name": "Government of Nepal",
-            "image": {
-              "src": "https://files.dghub.org/koshi/nepal-goverment.png",
-              "alt": "Government of Nepal"
-            }
-          },
-          {
-            "name": "Geneva Digital Health Hub",
-            "image": {
-              "src": "https://files.dghub.org/koshi/gdhub_logo.png",
-              "alt": "Geneva Digital Health Hub"
-            }
-          },
-          {
-            "name": "University of Geneva",
-            "image": {
-              "src": "https://files.dghub.org/koshi/unige.png",
-              "alt": "University of Geneva"
-            }
-          }
-        ]
-      }
     },
     "services": {
       "seo": {
