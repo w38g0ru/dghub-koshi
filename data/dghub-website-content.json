@@ -2,7 +2,12 @@
   "site": {
     "name": "dgHub",
     "programName": "dgHub",
-    "language": "en"
+    "language": "en",
+    "social": {
+      "ogImage": "assets/images/dghub-facebook-profile.png",
+      "twitterImage": "assets/images/dghub-twitter-x-profile.png",
+      "ogImageAlt": "dgHub logo"
+    }
   },
   "navigation": [
     {
@@ -35,12 +40,12 @@
     "home": {
       "seo": {
         "title": "Koshi Telemedicine Program | dgHub",
-        "description": "Discover how BPKIHS connect rural health workers with specialist care through telemedicine across Koshi Province, Nepal."
+        "description": "Discover how BPKIHS connects rural health workers with specialist care through telemedicine across Koshi Province, Nepal."
       },
       "hero": {
         "label": "Koshi Province Telemedicine",
         "title": "Bridging Rural Health Gaps Across Koshi Province",
-        "description": "Connecting 100 rural health posts across Koshi Province with doctors and specialists at B.P. Koirala Institute of Health Sciences (BPKIHS) to overcome geographical and gender barriers. This platform preserves our tele-expertise network, training resources, and impact data to support long-term local leadership."
+        "description": "Connecting 106 rural health centers across 56 municipalities and 13 districts of Koshi Province with doctors and specialists at B.P. Koirala Institute of Health Sciences (BPKIHS). This platform preserves our tele-expertise network, training resources, and impact data to support long-term local ownership."
       },
       "reach": [
         {
@@ -70,25 +75,64 @@
       ],
       "challenges": {
         "title": "From implementation to the next chapter",
-        "intro": "We have moved beyond discussing what telemedicine is and how it works to exploring its challenges, opportunities, and future potential, building on the success stories we already have.",
+        "intro": "Having achieved our core rollout across Koshi Province, our focus now shifts to sustaining local clinical capacity, municipal stewardship, and equitable digital care.",
         "items": [
-          {"title": "What still gets in the way", "description": "Unreliable connectivity and power, limited equipment, staff time, privacy concerns, and gaps in follow-up can make digital care difficult to deliver consistently.", "icon": "challenges"},
-          {"title": "Where the opportunity lies", "description": "Telemedicine can help local teams access specialist advice, reduce avoidable travel, strengthen referrals, and support ongoing learning when it is integrated into routine care.", "icon": "opportunities"},
-          {"title": "What the future requires", "description": "Sustained progress will depend on local ownership, practical financing, interoperable records, workforce support, evidence, and equitable access for patients.", "icon": "future"}
+          {
+            "title": "What still gets in the way",
+            "description": "Unreliable connectivity and power, limited equipment, staff time, privacy concerns, and gaps in follow-up can make digital care difficult to deliver consistently.",
+            "icon": "challenges"
+          },
+          {
+            "title": "Where the opportunity lies",
+            "description": "Telemedicine helps local teams access specialist advice, reduce avoidable travel, strengthen referrals, and support ongoing learning when integrated into routine care.",
+            "icon": "opportunities"
+          },
+          {
+            "title": "What the future requires",
+            "description": "Sustained progress depends on local ownership, practical financing, interoperable records, workforce support, evidence, and equitable access for patients.",
+            "icon": "future"
+          }
         ]
       }
     },
     "aboutUs": {
-      "seo": {"title": "About Us | Advancing Equitable Digital Health | dgHub", "description": "Learn how the Koshi Telemedicine program advances equitable digital health across Eastern Nepal through local clinical leadership and trusted partnerships."},
+      "seo": {
+        "title": "About Us | Advancing Equitable Digital Health | dgHub",
+        "description": "Learn how the Koshi Telemedicine program advances equitable digital health across Eastern Nepal through local clinical leadership and trusted partnerships."
+      },
       "label": "About Us",
       "title": "Advancing Equitable Digital Health in Eastern Nepal",
-      "programIntro": "The Koshi Telemedicine program connects 100 rural health posts across all 14 districts of Koshi Province with specialists at B.P. Koirala Institute of Health Sciences (BPKIHS) in Dharan, expanding equitable primary care to over 627,000 people. Proven to significantly reduce unnecessary hospital referrals and patient travel expenses, the initiative pairs resilient tablet infrastructure with 400 trained local health workers and Female Community Health Volunteers (FCHVs)—building a self-sustaining network designed for long-term local ownership within Nepal's national health system.",
-      "partnersSection": {"title": "Our Partners", "intro": "Led by B.P. Koirala Institute of Health Sciences (BPKIHS) in Dharan, the initiative is co-developed with the Geneva Digital Health Hub (gdhub / HI5Lab, University of Geneva), the Swiss Agency for Development and Cooperation (SDC), and the RAFT Telemedicine Network. Local implementation and long-term sustainability are anchored through Koshi Province health authorities, local municipalities, and Hospital Development Committees.", "list": [
-        {"name": "B.P. Koirala Institute of Health Sciences (BPKIHS)", "location": "Dharan, Nepal", "role": "Local Clinical Hub & Implementation Lead", "logo": "assets/images/bpkihs.png"},
-        {"name": "Geneva Digital Health Hub (gdhub) — HI5Lab", "location": "University of Geneva, Switzerland", "role": "Digital Health Research & Evaluation Partner", "logo": "assets/images/gdhub_logo.png"},
-        {"name": "Swiss Agency for Development and Cooperation (SDC)", "location": "Switzerland", "role": "Strategic & Development Support Partner", "logo": "assets/images/swiss-logo-flag.svg"},
-        {"name": "Local Municipalities", "location": "Koshi Province, Nepal", "role": "Local Governance", "logo": "assets/images/Emblem_of_Nepal.svg"}
-      ]}
+      "programIntro": "Initiated through early tele-education and rural pilot projects in eastern Nepal, the Koshi Telemedicine program connects peripheral health facilities with specialists at B.P. Koirala Institute of Health Sciences (BPKIHS) in Dharan. By pairing resilient tablet infrastructure with 400 trained local health workers and Female Community Health Volunteers (FCHVs), the initiative reduces unnecessary hospital referrals and patient travel costs while building a sustainable network anchored in local ownership.",
+      "partnersSection": {
+        "title": "Our Partners",
+        "intro": "Led by B.P. Koirala Institute of Health Sciences (BPKIHS) in Dharan, the initiative is co-developed with the Geneva Digital Health Hub (gdhub / HI5Lab, University of Geneva), the Swiss Agency for Development and Cooperation (SDC), and the RAFT Telemedicine Network. Local implementation and long-term sustainability are anchored through Koshi Province health authorities, local municipalities, and Hospital Development Committees.",
+        "list": [
+          {
+            "name": "B.P. Koirala Institute of Health Sciences (BPKIHS)",
+            "location": "Dharan, Nepal",
+            "role": "Local Clinical Hub & Implementation Lead",
+            "logo": "assets/images/bpkihs.png"
+          },
+          {
+            "name": "Geneva Digital Health Hub (gdhub) — HI5Lab",
+            "location": "University of Geneva, Switzerland",
+            "role": "Digital Health Research & Evaluation Partner",
+            "logo": "assets/images/gdhub_logo.png"
+          },
+          {
+            "name": "Swiss Agency for Development and Cooperation (SDC)",
+            "location": "Switzerland",
+            "role": "Strategic & Development Support Partner",
+            "logo": "assets/images/swiss-logo-flag.svg"
+          },
+          {
+            "name": "Local Municipalities",
+            "location": "Koshi Province, Nepal",
+            "role": "Local Governance & Stewardship",
+            "logo": "assets/images/Emblem_of_Nepal.svg"
+          }
+        ]
+      }
     },
     "introduction": {
       "seo": {
@@ -97,8 +141,8 @@
       },
       "label": "Introduction",
       "title": "Bridging Rural Health Gaps Through Tele-Expertise",
-      "shortDescription": "The Koshi Telemedicine program connects 100 rural health posts across all 14 districts of Koshi Province with specialists at B.P. Koirala Institute of Health Sciences (BPKIHS) in Dharan, expanding equitable primary care to over 627,000 people. Proven to significantly reduce unnecessary hospital referrals and patient travel expenses, the initiative pairs resilient tablet infrastructure with 100+ trained local health workers and Female Community Health Volunteers (FCHVs)—building a self-sustaining network designed for long-term local ownership within Nepal’s national health system.",
-      "description": "Initiated in 2013 and expanding into active telemedicine pilots in 2015 across Bhojpur, Dhankuta, Ilam, and Udayapur, the Koshi Telemedicine program connects peripheral health posts with specialists at B.P. Koirala Institute of Health Sciences (BPKIHS) in Dharan. Developed in collaboration with the Geneva Digital Health Hub (gdhub / HI5Lab, University of Geneva), the Swiss Agency for Development and Cooperation (SDC), and the RAFT network, the initiative scales tablet-based teleconsultations to 100 rural health posts across all 14 districts of Koshi Province—serving a catchment population of over 627,000 people.",
+      "shortDescription": "The Koshi Telemedicine program connects 106 rural health centers across 56 municipalities and 13 districts of Koshi Province with specialists at B.P. Koirala Institute of Health Sciences (BPKIHS) in Dharan, expanding equitable primary care across Terai, Hill, and Mountain communities.",
+      "description": "Initiated in 2013 and expanding into active telemedicine pilots in 2015 across Bhojpur, Dhankuta, Ilam, and Udayapur, the program evolved from an initial 100-site target into a 106-facility network spanning 56 municipalities and 13 districts. Developed in collaboration with the Geneva Digital Health Hub (gdhub / HI5Lab, University of Geneva), the Swiss Agency for Development and Cooperation (SDC), and the RAFT network, it delivers weekly tablet-based teleconsultations to rural communities across eastern Nepal.",
       "highlights": [
         {
           "title": "Overcoming Geographical & Gender Barriers",
@@ -109,8 +153,8 @@
           "description": "With 200 peripheral health workers and 200 FCHVs trained, low-cost tablet infrastructure, and Memoranda of Understanding (MoUs) with local municipalities and Hospital Development Committees, the network is designed to transition seamlessly into Nepal's national digital health strategy."
         },
         {
-          "title": "Province-Wide Scale Across 100 Rural Health Posts",
-          "description": "Expanding across all 14 districts of Koshi Province, the network equips 100 internet-connected rural health posts with dedicated weekly teleconsultation schedules—extending specialist support from BPKIHS in Dharan to a catchment population of over 627,000 people, including more than 321,000 women and 47,000 elderly residents."
+          "title": "Province-Wide Scale Across 106 Rural Health Centers",
+          "description": "Spanning 56 municipalities across 13 districts of Koshi Province, the network equips 106 internet-connected rural health centers with dedicated weekly teleconsultation schedules—extending specialist support from BPKIHS in Dharan across Terai, Hill, and Mountain regions."
         },
         {
           "title": "Grassroots Community Mobilization & Health Education",
@@ -126,23 +170,17 @@
         }
       ],
       "howItWorks": [
-        {"title": "Care starts locally", "description": "A health worker assesses the patient at a rural health post and prepares the case for a scheduled teleconsultation."},
-        {"title": "Specialists join remotely", "description": "BPKIHS doctors and specialists review the case, provide clinical guidance, and support diagnosis and management."},
-        {"title": "Communities stay connected", "description": "Local health workers and FCHVs support follow-up, referrals, and continued access to care close to home."}
-      ]
-    },
-    "services": {
-      "seo": {
-        "title": "Telemedicine Services in Koshi Province | dgHub",
-        "description": "See how the Koshi Telemedicine program supports remote consultations, local health teams, and specialist clinical advice from BPKIHS."
-      },
-      "title": "Telemedicine services",
-      "intro": "The implementation phase is nearing completion. This page records the telemedicine model, services, and operating experience that can inform future programs and local continuation.",
-      "items": [
         {
-          "title": "Telemedicine 2.0",
-          "description": "BPKIHS and the Geneva Digital Health Hub resumed telemedicine at four facilities in Dhankuta, Bhojpur, Udayapur, and Ilam. Local teams use the program’s online system to register and record consultations. Weekly sessions connect them with BPKIHS clinicians.",
-          "icon": "video"
+          "title": "Care starts locally",
+          "description": "A health worker assesses the patient at a rural health post and prepares the case for a scheduled teleconsultation."
+        },
+        {
+          "title": "Specialists join remotely",
+          "description": "BPKIHS doctors and specialists review the case, provide clinical guidance, and support diagnosis and management."
+        },
+        {
+          "title": "Communities stay connected",
+          "description": "Local health workers and FCHVs support follow-up, referrals, and continued access to care close to home."
         }
       ]
     },
@@ -152,6 +190,7 @@
         "description": "Explore webinars, workshops, training, and shared learning from the Koshi Province Telemedicine program."
       },
       "title": "Activities",
+      "intro": "Explore events and shared learning from health workers who delivered telemedicine in Koshi Province. These activities form part of the program record and can guide future implementation.",
       "items": [
         {
           "type": "Webinar",
@@ -177,8 +216,7 @@
           },
           "icon": "presentation"
         }
-      ],
-      "intro": "Explore events and shared learning from health workers who delivered telemedicine in Koshi Province. These activities form part of the program record and can guide future implementation."
+      ]
     },
     "team": {
       "seo": {
@@ -192,57 +230,37 @@
           "name": "Prof. (Dr.) Narendra Bhatta",
           "role": "Focal Person, eHealth & Telemedicine Program",
           "bio": "B.P. Koirala Institute of Health Sciences, Dharan, Nepal",
-          "imageUrl": "https://dghealthcon.net/images/prof-narendra-bhatta.jpg",
+          "imageUrl": "assets/images/prof-narendra-bhatta.jpg",
           "imageAlt": "Prof. Dr. Narendra Bhatta"
         },
         {
           "name": "Dr. Pramendra Prasad Gupta",
           "role": "Medical Coordinator, eHealth & Telemedicine Program",
           "bio": "B.P. Koirala Institute of Health Sciences, Dharan, Nepal",
-          "imageUrl": "https://webinar.dghub.org/assets/images/dr-pramendra-gupta.jpg",
+          "imageUrl": "assets/images/dr-pramendra-gupta.jpg",
           "imageAlt": "Dr. Pramendra Prasad Gupta"
         },
         {
           "name": "Rakesh Kumar Das",
-          "role": "IT Head",
+          "role": "IT Head / Coordinator",
           "bio": "B.P. Koirala Institute of Health Sciences",
-          "imageUrl": "https://dghealthcon.net/images/rakesh-kumar-das-removebg-preview.png",
+          "imageUrl": "assets/images/rakesh-kumar-das-removebg-preview.png",
           "imageAlt": "Rakesh Kumar Das"
         },
         {
           "name": "Anish Bhattarai",
           "role": "Technical Coordinator",
           "bio": "eHealth and Telemedicine Program (BPKIHS)",
-          "imageUrl": "https://webinar.dghub.org/assets/images/Anish-Bhattarai.jpg",
+          "imageUrl": "assets/images/Anish-Bhattarai.jpg",
           "imageAlt": "Anish Bhattarai"
         },
         {
           "name": "Santoshi Limbu",
           "role": "Research Assistant",
           "bio": "Scaleup Program (BPKIHS)",
-          "imageUrl": "https://webinar.dghub.org/assets/images/Santoshi-Limbu.jpg",
+          "imageUrl": "assets/images/Santoshi-Limbu.jpg",
           "imageAlt": "Santoshi Limbu"
         }
-      ]
-    },
-    "future": {
-      "seo": {
-        "title": "The Future of Koshi Telemedicine | dgHub",
-        "description": "Learn how the Koshi Telemedicine program preserves local capacity, partnerships, and practical lessons for the future of digital health."
-      },
-      "title": "The next chapter of Koshi Telemedicine",
-      "intro": "The program is approaching completion. Its future value is not only in the consultations delivered, but also in the local capacity, partnerships, and practical lessons created across Koshi Province.",
-      "purpose": "This website will continue as a public program archive and a point of connection for health workers, municipalities, government partners, researchers, and future implementers.",
-      "priorities": [
-        "Document the model, results, and lessons learned from implementation.",
-        "Support local teams and partners who want to sustain or adapt telemedicine services.",
-        "Share evidence and practical resources for future digital health initiatives.",
-        "Keep a clear contact route open for collaboration and technical questions."
-      ],
-      "uses": [
-        {"title": "A public record", "description": "Preserve the story of the network, its partners, activities, and reach across Koshi Province.", "icon": "presentation"},
-        {"title": "A learning resource", "description": "Help future programs learn from the operational experience of local health workers and BPKIHS specialists.", "icon": "help"},
-        {"title": "A collaboration point", "description": "Connect municipalities, health institutions, and digital health partners around future opportunities.", "icon": "network"}
       ]
     },
     "contact": {

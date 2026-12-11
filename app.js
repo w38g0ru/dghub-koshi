@@ -94,14 +94,15 @@ function updateSEO(page, p) {
   setMeta('meta[property="og:title"]', "property", title);
   setMeta('meta[property="og:description"]', "property", description);
   setMeta('meta[property="og:url"]', "property", url.href);
-  setMeta('meta[property="og:image"]', "property", new URL("assets/images/dghub-facebook-profile.png", window.location.href).href);
-  setMeta('meta[property="og:image:alt"]', "property", "dgHub Facebook profile logo");
+  const social = data.site.social || {};
+  setMeta('meta[property="og:image"]', "property", new URL(social.ogImage || "assets/images/dghub-facebook-profile.png", window.location.href).href);
+  setMeta('meta[property="og:image:alt"]', "property", social.ogImageAlt || "dgHub logo");
   setMeta('meta[property="og:image:type"]', "property", "image/png");
   setMeta('meta[property="og:image:width"]', "property", "1254");
   setMeta('meta[property="og:image:height"]', "property", "1254");
   setMeta('meta[name="twitter:title"]', "name", title);
   setMeta('meta[name="twitter:description"]', "name", description);
-  setMeta('meta[name="twitter:image"]', "name", new URL("assets/images/dghub-twitter-x-profile.png", window.location.href).href);
+  setMeta('meta[name="twitter:image"]', "name", new URL(social.twitterImage || "assets/images/dghub-twitter-x-profile.png", window.location.href).href);
   const canonical = document.head.querySelector('link[rel="canonical"]');
   if (canonical) canonical.href = url.href;
 }
