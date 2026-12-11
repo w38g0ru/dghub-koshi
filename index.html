@@ -31,6 +31,35 @@
   <style>.team-grid .person img{height:180px;object-fit:contain;object-position:center;background:var(--mint);border:1px solid #d5e5e3;padding:10px}</style>
   <style>.team-grid{grid-template-columns:repeat(3,1fr)}</style>
   <style>.activity-list{display:grid;gap:24px}</style>
+  <style>
+    .hero { background: linear-gradient(90deg, rgba(10,38,45,.94) 0%, rgba(10,38,45,.82) 45%, rgba(10,38,45,.42) 100%), url('https://webinar.dghub.org/assets/images/bpkihs-spoke-telemedicine.webp') center/cover; color: #fff; min-height: 620px; }
+    .hero:after { display: none; }
+    .hero-inner { display: block; min-height: 620px; padding-top: 150px; }
+    .hero-inner > div:first-child { max-width: 680px; }
+    .hero-art { display: none; }
+    .hero .eyebrow { color: #7bd4c4; }
+    .hero h1 { color: #fff; max-width: 620px; }
+    .hero p { color: #c7dfdc; }
+    .hero-art { border-radius: 24px 150px 24px 150px; border: 8px solid rgba(255,255,255,.14); box-shadow: 0 26px 70px rgba(0,0,0,.28); }
+    .hero-art:before { background: var(--orange); box-shadow: 0 14px 30px rgba(0,0,0,.25); }
+    .hero .hero-inner > div:first-child { position: relative; z-index: 2; }
+    .hero .hero-inner > div:first-child:after { content: 'LOCAL CARE  /  SPECIALIST SUPPORT'; display: block; margin-top: 52px; color: #86aaa7; font-size: 11px; letter-spacing: .16em; }
+    @media (max-width: 800px) {
+      .hero { min-height: 0; }
+      .hero { background-position: 63% center; }
+      .hero-inner { min-height: 0; padding: 100px 0; }
+      .hero:before { content: ''; position: absolute; inset: 0; background: rgba(10,38,45,.18); }
+    }
+    footer { background: #102f38; color: #d9eeeb; }
+    footer .footer-copy, footer p, footer .footer-bottom { color: #b8d3cf; }
+    footer .footer-copy { font-size: 15px; line-height: 1.6; max-width: 280px; }
+    footer .footer-label { color: #86d4c5; margin-bottom: 16px; }
+    footer .footer-links a, footer .footer-grid a { color: #d9eeeb; transition: color .2s ease, transform .2s ease; }
+    footer .footer-links a:hover, footer .footer-grid a:hover { color: #fff; }
+    footer .footer-grid > div:last-child p { line-height: 1.75; }
+    footer .footer-bottom { border-top-color: rgba(216,240,233,.22); }
+    footer .footer-bottom span:last-child { color: #8fb6b0; }
+  </style>
 </head>
 <body>
   <div class="topline"><div class="container topinner"><span>eHealth &amp; Telemedicine Program · BPKIHS</span><span class="topnote">Serving rural communities across Koshi Province, Nepal</span></div></div>
