@@ -85,9 +85,9 @@
       "programIntro": "The Koshi Telemedicine program connects 100 rural health posts across all 14 districts of Koshi Province with specialists at B.P. Koirala Institute of Health Sciences (BPKIHS) in Dharan, expanding equitable primary care to over 627,000 people. Proven to significantly reduce unnecessary hospital referrals and patient travel expenses, the initiative pairs resilient tablet infrastructure with 400 trained local health workers and Female Community Health Volunteers (FCHVs)—building a self-sustaining network designed for long-term local ownership within Nepal's national health system.",
       "partnersSection": {"title": "Our Partners", "intro": "Led by B.P. Koirala Institute of Health Sciences (BPKIHS) in Dharan, the initiative is co-developed with the Geneva Digital Health Hub (gdhub / HI5Lab, University of Geneva), the Swiss Agency for Development and Cooperation (SDC), and the RAFT Telemedicine Network. Local implementation and long-term sustainability are anchored through Koshi Province health authorities, local municipalities, and Hospital Development Committees.", "list": [
         {"name": "B.P. Koirala Institute of Health Sciences (BPKIHS)", "location": "Dharan, Nepal", "role": "Local Clinical Hub & Implementation Lead", "logo": "assets/images/bpkihs.png"},
-        {"name": "Geneva Digital Health Hub (gdhub) — HI5Lab", "location": "University of Geneva, Switzerland", "role": "Digital Health Research & Evaluation Partner", "logo": "assets/images/dghub-logo.png"},
-        {"name": "Swiss Agency for Development and Cooperation (SDC)", "location": "Switzerland / Nepal", "role": "Strategic & Development Support Partner"},
-        {"name": "RAFT Telemedicine Network & Local Municipalities", "location": "Koshi Province, Nepal", "role": "Telemedicine Expertise & Local Governance"}
+        {"name": "Geneva Digital Health Hub (gdhub) — HI5Lab", "location": "University of Geneva, Switzerland", "role": "Digital Health Research & Evaluation Partner", "logo": "assets/images/gdhub_logo.png"},
+        {"name": "Swiss Agency for Development and Cooperation (SDC)", "location": "Switzerland", "role": "Strategic & Development Support Partner", "logo": "assets/images/swiss-logo-flag.svg"},
+        {"name": "Local Municipalities", "location": "Koshi Province, Nepal", "role": "Local Governance", "logo": "assets/images/Emblem_of_Nepal.svg"}
       ]}
     },
     "introduction": {
