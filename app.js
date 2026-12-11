@@ -40,7 +40,7 @@ function render() {
     .map((n) => link(n.page, n.label))
     .join("");
   const page = location.hash.slice(1) || "home";
-  document.title = `${data.site.programName} · ${pages[page]?.title || "Telemedicine for Koshi Province"}`;
+  updateSEO(page, pages[page] || pages.home);
   nav
     .querySelectorAll("a")
     .forEach((a) =>
@@ -72,6 +72,32 @@ function render() {
       (q) => (q.onclick = () => q.parentElement.classList.toggle("open")),
     );
   nav.classList.remove("open");
+}
+
+function updateSEO(page, p) {
+  const seo = p.seo || {};
+  const title = seo.title || `${p.title || "Koshi Telemedicine"} | dgHub`;
+  const description = seo.description || p.intro || "Explore dgHub's Koshi Telemedicine program in Koshi Province, Nepal.";
+  const url = new URL(window.location.href);
+  url.hash = page === "home" ? "" : page;
+  document.title = title;
+  const setMeta = (selector, attribute, content) => {
+    let element = document.head.querySelector(selector);
+    if (!element) {
+      element = document.createElement("meta");
+      element.setAttribute(attribute, selector.includes("property") ? selector.match(/\[property=\"([^\"]+)/)[1] : selector.match(/\[name=\"([^\"]+)/)[1]);
+      document.head.appendChild(element);
+    }
+    element.setAttribute("content", content);
+  };
+  setMeta('meta[name="description"]', "name", description);
+  setMeta('meta[property="og:title"]', "property", title);
+  setMeta('meta[property="og:description"]', "property", description);
+  setMeta('meta[property="og:url"]', "property", url.href);
+  setMeta('meta[name="twitter:title"]', "name", title);
+  setMeta('meta[name="twitter:description"]', "name", description);
+  const canonical = document.head.querySelector('link[rel="canonical"]');
+  if (canonical) canonical.href = url.href;
 }
 
 function pageHTML(page, p) {

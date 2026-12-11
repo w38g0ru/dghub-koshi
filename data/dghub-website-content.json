@@ -33,6 +33,10 @@
   ],
   "pages": {
     "home": {
+      "seo": {
+        "title": "Koshi Telemedicine Program | dgHub",
+        "description": "Discover how dgHub and BPKIHS connect rural health workers with specialist care through telemedicine across Koshi Province, Nepal."
+      },
       "hero": {
         "label": "Koshi Province Telemedicine",
         "title": "A digital health network built to last",
@@ -75,6 +79,10 @@
       }
     },
     "about": {
+      "seo": {
+        "title": "About the Koshi Telemedicine Program | dgHub",
+        "description": "Learn about dgHub's Koshi Telemedicine program, its BPKIHS and University of Geneva partners, and how it supports rural healthcare in Nepal."
+      },
       "title": "About dgHub",
       "intro": "BPKIHS leads the Koshi telemedicine program in collaboration with dgHub and the University of Geneva. The program works to improve access to primary care in rural Koshi Province, with particular attention to women, older people, and underserved communities.",
       "howItWorks": [
@@ -118,6 +126,10 @@
       }
     },
     "services": {
+      "seo": {
+        "title": "Telemedicine Services in Koshi Province | dgHub",
+        "description": "See how the Koshi Telemedicine program supports remote consultations, local health teams, and specialist clinical advice from BPKIHS."
+      },
       "title": "Telemedicine services",
       "intro": "The implementation phase is nearing completion. This page records the telemedicine model, services, and operating experience that can inform future programs and local continuation.",
       "items": [
@@ -129,6 +141,10 @@
       ]
     },
     "activities": {
+      "seo": {
+        "title": "Koshi Telemedicine Activities and Events | dgHub",
+        "description": "Explore webinars, workshops, training, and shared learning from the Koshi Province Telemedicine program."
+      },
       "title": "Activities",
       "items": [
         {
@@ -159,6 +175,10 @@
       "intro": "Explore events and shared learning from health workers who delivered telemedicine in Koshi Province. These activities form part of the program record and can guide future implementation."
     },
     "team": {
+      "seo": {
+        "title": "Koshi Telemedicine Team | dgHub",
+        "description": "Meet the BPKIHS eHealth and Telemedicine team leading clinical coordination, technical support, and implementation in Koshi Province."
+      },
       "title": "Meet the team",
       "intro": "The eHealth & Telemedicine Program at BPKIHS leads clinical coordination, technical support, and implementation.",
       "members": [
@@ -200,6 +220,10 @@
       ]
     },
     "future": {
+      "seo": {
+        "title": "The Future of Koshi Telemedicine | dgHub",
+        "description": "Learn how the Koshi Telemedicine program preserves local capacity, partnerships, and practical lessons for the future of digital health."
+      },
       "title": "The next chapter of Koshi Telemedicine",
       "intro": "The program is approaching completion. Its future value is not only in the consultations delivered, but also in the local capacity, partnerships, and practical lessons created across Koshi Province.",
       "purpose": "This website will continue as a public program archive and a point of connection for health workers, municipalities, government partners, researchers, and future implementers.",
@@ -216,6 +240,10 @@
       ]
     },
     "contact": {
+      "seo": {
+        "title": "Contact the Koshi Telemedicine Program | dgHub",
+        "description": "Contact the eHealth and Telemedicine Program at BPKIHS for collaboration, municipality coordination, telemedicine operations, and technical support."
+      },
       "title": "Contact the Koshi telemedicine program",
       "intro": "Get help with municipality coordination, telemedicine operations, and technical support.",
       "organization": "eHealth & Telemedicine Program, B.P. Koirala Institute of Health Sciences",
