@@ -125,12 +125,10 @@
           "description": "Through structured pre- and post-deployment tracking, gender-disaggregated consultation metrics, and formative supervision workshops, the program generates actionable evidence aligned with UN Sustainable Development Goals (SDGs 3, 9, and 10) to guide national and international digital health policy."
         }
       ],
-
-      "partners": [
-        "B.P. Koirala Institute of Health Sciences (BPKIHS), Dharan",
-        "Geneva Digital Health Hub (gdhub) — HI5Lab, University of Geneva",
-        "Swiss Agency for Development and Cooperation (SDC)",
-        "RAFT Telemedicine Network & Local Municipalities of Koshi Province"
+      "howItWorks": [
+        {"title": "Care starts locally", "description": "A health worker assesses the patient at a rural health post and prepares the case for a scheduled teleconsultation."},
+        {"title": "Specialists join remotely", "description": "BPKIHS doctors and specialists review the case, provide clinical guidance, and support diagnosis and management."},
+        {"title": "Communities stay connected", "description": "Local health workers and FCHVs support follow-up, referrals, and continued access to care close to home."}
       ]
     },
     "services": {
