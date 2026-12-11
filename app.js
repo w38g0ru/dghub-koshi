@@ -130,7 +130,7 @@ function home(p) {
 }
 
 function about(p) {
-  return `${pageTop(p)}<section class="section"><div class="container split"><div class="prose"><p>${p.intro}</p><p>${p.sustainability}</p></div><div><p class="eyebrow">How it works</p><ol class="checklist">${p.howItWorks.map((x) => `<li>${x}</li>`).join("")}</ol></div></div></section><section class="section" style="background:var(--sky)"><div class="container"><h2 style="margin:0 0 30px">${p.partners.title}</h2><div class="partners">${p.partners.items.map((x) => `<div class="partner">${x.image ? `<img src="${x.image.src}" alt="${x.image.alt}">` : x.name}</div>`).join("")}</div></div></section>`;
+  return `<section class="page-hero"><div class="container"><p class="eyebrow">${p.label || "About the program"}</p><h1>${p.title}</h1><p>${p.description}</p></div></section><section class="section"><div class="container"><div class="about-intro"><p class="eyebrow">The program at a glance</p><p class="about-lead">${p.description}</p></div><div class="about-highlights">${p.highlights.map((x, index) => `<article class="about-highlight"><div class="about-highlight-number">0${index + 1}</div><div><h2>${x.title}</h2><p>${x.description}</p></div></article>`).join("")}</div></div></section><section class="section about-partners" style="background:var(--sky)"><div class="container"><p class="eyebrow">Working together</p><h2>Program partners</h2><div class="partner-list">${p.partners.map((x) => `<div class="partner-list-item"><span aria-hidden="true">＋</span><span>${x}</span></div>`).join("")}</div></div></section>`;
 }
 
 function generic(p) {
@@ -159,14 +159,6 @@ home = function(p) {
     end = html.indexOf("</section>", start) + 10,
     reach = `<section class="reach section"><div class="container"><div class="reach-grid">${p.reach.map((x) => `<div class="reach-card"><div class="value">${x.value}</div><p>${x.label}</p><p class="reach-description">${x.description || ""}</p></div>`).join("")}</div></div></section>`;
   return html.slice(0, start) + reach + html.slice(end);
-};
-const originalAbout = about;
-about = function (p) {
-  const html = originalAbout(p);
-  const start = html.indexOf('<section class="section">');
-  const end = html.indexOf('</section>', start) + 10;
-  const section = `<section class="section"><div class="container split"><div class="prose"><p>${p.intro}</p><p>${p.sustainability}</p></div><img class="about-logo" src="assets/images/dghub-facebook-profile.png" alt="dgHub logo"></div></section>`;
-  return html.slice(0, start) + section + html.slice(end);
 };
 window.addEventListener("hashchange", () => data && render());
 document.querySelector(".menu-toggle").onclick = () =>
