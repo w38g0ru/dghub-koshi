@@ -205,13 +205,49 @@
           "icon": "presentation"
         },
         {
-          "type": "Workshop",
-          "title": "Digital Health & Electronic Medical Records Training",
-          "date": "2026-12-15",
-          "description": "An interactive session for district hospital clinicians and IT staff on implementing interoperable patient records, data privacy protocols, and tele-consultation workflows across rural health posts.",
+          "type": "Orientation",
+          "title": "FCHV Orientation Program, Biratnagar",
+          "date": "2026-01-12",
+          "description": "An orientation session in Biratnagar engaging Female Community Health Volunteers (FCHVs) to strengthen grassroots awareness, community outreach, and rural patient referral pathways for telemedicine services.",
           "link": {
-            "label": "View workshop details",
-            "url": "https://dghub.org",
+            "label": "View program photos",
+            "url": "https://photos.app.goo.gl/Nto1hMHwqk9VpStc8",
+            "icon": "external-link"
+          },
+          "icon": "users"
+        },
+        {
+          "type": "Training",
+          "title": "Regional Telemedicine Training and Orientation, Birtamod",
+          "date": "2025-08-07",
+          "description": "A regional telemedicine orientation and capacity-building session for 37 health personnel across Jhapa, Morang, Ilam, Panchthar, and Taplejung districts, supported by 35 BPKIHS-provided and 2 municipality-funded equipment setups.",
+          "link": {
+            "label": "View program photos",
+            "url": "https://photos.app.goo.gl/yjFiVYtj8ZJ9KgpE7",
+            "icon": "external-link"
+          },
+          "icon": "presentation"
+        },
+        {
+          "type": "Training",
+          "title": "Regional Telemedicine Training and Orientation, Dhankuta",
+          "date": "2025-06-05",
+          "description": "A regional telemedicine training and orientation program for 29 health workers from Dhankuta, Bhojpur, Terhathum, and Sankhuwasabha districts, backed by 25 BPKIHS-provided and 4 municipality-funded equipment sets.",
+          "link": {
+            "label": "View program photos",
+            "url": "https://photos.app.goo.gl/hbKjEK8QvDCbYF7f9",
+            "icon": "external-link"
+          },
+          "icon": "presentation"
+        },
+        {
+          "type": "Training",
+          "title": "Regional Telemedicine Training and Orientation, Katari",
+          "date": "2025-05-15",
+          "description": "A regional orientation and hands-on telemedicine training for 33 participants representing Solukhumbu, Khotang, Udayapur, and Okhaldhunga districts, supported by 29 BPKIHS-provided and 4 municipality-funded equipment units.",
+          "link": {
+            "label": "View program photos",
+            "url": "https://photos.app.goo.gl/1WqrwLPpby64apGh9",
             "icon": "external-link"
           },
           "icon": "presentation"
